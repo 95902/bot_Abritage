@@ -1,0 +1,53 @@
+# Binaries
+bot
+botctl
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test binaries
+*.test
+*.out
+
+# Go workspace
+go.work
+go.work.sum
+
+# Environment variables (CRITICAL - NEVER commit secrets!)
+.env
+.env.local
+.env.production
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Build artifacts
+dist/
+build/
+coverage.out
+
+# Temporary files
+tmp/
+temp/
+NUL
+
+# Claude Code local settings (user-specific)
+.claude/settings.local.json
